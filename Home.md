@@ -80,3 +80,6 @@ Formålet med denne opgave er at designe og implementere et personligt kode bibl
 ### Denne opgavedokumentation giver en overordnet vejledning til design og implementering af et personligt kodebibliotek med React-komponenter og services ved hjælp af JavaScript.
 
 ### Der vil blive tilføjet en figma fil når denne er færdiggjort
+https://www.figma.com/design/o9x2nysaFkB9VV5MVRymPz/Untitled?node-id=0-1&t=CtVPmxWkPrM5OOZP-1
+
+Dette er designet der opdateres løbene
